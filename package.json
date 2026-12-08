@@ -1,0 +1,18 @@
+{
+  "name": "grid-pathfinder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A* pathfinder with server-side image recognition",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test.cjs"
+  },
+  "dependencies": {
+    "express": "4.21.2",
+    "multer": "2.0.2",
+    "sharp": "0.34.5"
+  }
+}
